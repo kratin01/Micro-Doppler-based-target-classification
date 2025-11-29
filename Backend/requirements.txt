@@ -1,0 +1,12 @@
+# Python Backend Requirements
+# Install with: pip install -r requirements.txt
+
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+torch
+torchvision
+numpy
+scikit-learn
+joblib
